@@ -1,0 +1,40 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #1a1410;
+  --surface: #2a211a;
+  --surface2: #3d3128;
+  --accent: #e85d2c;
+  --accent-dim: #c44a22;
+  --text: #f5ebe3;
+  --muted: #a89888;
+  --border: #4a3d33;
+  --success: #3d9e6e;
+  --danger: #c94c4c;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input {
+  font: inherit;
+}
